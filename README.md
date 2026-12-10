@@ -87,13 +87,15 @@ Atualmente, estou explorando desenvolvimento, UX/UI e design de interfaces, cons
 <br>
 
 
-# GITHUB STATS
+# GITHUB STATUS
 
 <div align="center">
   <a href="https://github.com/Amanda-Aziz">
     
   <img height="150em" src="https://github-readme-stats.shion.dev/api?username=Amanda-Aziz&show_icons=true&theme=omni&hide_border=false&include_all_commits=false&count_private=false"/>
+  
   <img height="150em" src="https://streak-stats.demolab.com/?user=Amanda-Aziz&theme=omni&hide_border=false"/>
+  
   <img height="150em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Amanda-Aziz&theme=omni&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
   
   </a>
