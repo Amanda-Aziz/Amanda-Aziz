@@ -36,7 +36,7 @@ Atualmente, estou explorando desenvolvimento, UX/UI e design de interfaces, cons
   
 ### ✷ FORMAÇÃO
 ♡ Técnica em TI: EM + Tecnico (Senac, 2022–2024) 💻 <br>
-♡ Graduanda em Ciência da Computação — UNICAP (2025.1 - 2029.1) 🎯
+♡ Graduanda em Ciência da Computação (2025.1 - 2029.1) 🎯
 ### ✷ NO MOMENTO
 ♡ Aprimorando **JavaScript** e refinando técnicas de **CSS moderno**  ⊹
 </div>
